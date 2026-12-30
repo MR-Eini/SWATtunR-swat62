@@ -14,7 +14,7 @@ knitr::opts_chunk$set(echo = TRUE)
 
 **SWATtunR** is an open-source R package designed to automate and enhance the calibration and validation of SWAT+ (Soil and Water Assessment Tool) models. It provides a flexible and comprehensive suite of functions and workflows to support users in building fully scripted, reproducible hydrological modeling processes in R.
 
-The package integrates with other SWAT-related R packages as [SWATbuildR](https://github.com/chrisschuerz/SWATbuildR), [SWATprepR](https://biopsichas.github.io/SWATprepR/), [SWATfarmR](http://chrisschuerz.github.io/SWATfarmR/), [SWATdoctR](https://git.ufz.de/schuerz/swatdoctr), [SWATrunR](https://chrisschuerz.github.io/SWATrunR/), [SWATmeasR](https://github.com/chrisschuerz/SWATmeasR), [SWATreadR](https://github.com/chrisschuerz/SWATreadR), and [SWATdata](https://github.com/chrisschuerz/SWATdata) — forming a powerful and interoperable ecosystem of tools for hydrological and environmental modelers working with SWAT/SWAT+ models.
+The package integrates with other SWAT-related R packages as [SWATbuildR](https://github.com/chrisschuerz/SWATbuildR), [SWATprepR](https://swativerse.github.io/SWATprepR/), [SWATfarmR](http://chrisschuerz.github.io/SWATfarmR/), [SWATdoctR](https://git.ufz.de/schuerz/swatdoctr), [SWATrunR](https://chrisschuerz.github.io/SWATrunR/), [SWATmeasR](https://github.com/chrisschuerz/SWATmeasR), [SWATreadR](https://github.com/chrisschuerz/SWATreadR), and [SWATdata](https://github.com/chrisschuerz/SWATdata) — forming a powerful and interoperable ecosystem of tools for hydrological and environmental modelers working with SWAT/SWAT+ models.
 
 #### Key functionalities of **SWATtunR** include:
 

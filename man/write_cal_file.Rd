@@ -15,7 +15,7 @@ Examples of column naming conventions include:
 \item \code{"awc.sol | change = relchg"} — relative change
 }
 For full details on parameter definitions and conventions, see:
-\url{https://biopsichas.github.io/SWATtunR/articles/hc-par.html#hc_step2}}
+\url{https://swativerse.github.io/SWATtunR/articles/hc-par.html#hc_step2}}
 
 \item{model_path}{Path to the SWAT+ model directory.}
 

@@ -22,11 +22,11 @@ library(badger)
 
 # SWATtunR
 
-`r badge_devel("biopsichas/SWATtunR", "blue")`
-`r badge_last_commit("biopsichas/SWATtunR", "green")`
+`r badge_devel("swativerse/SWATtunR", "blue")`
+`r badge_last_commit("swativerse/SWATtunR", "green")`
 `r badge_lifecycle(stage = "stable")`
 `r badge_repostatus("active")`
-`r badge_code_size("biopsichas/SWATtunR")`
+`r badge_code_size("swativerse/SWATtunR")`
 `r badge_license("MIT")`
 `r badge_doi("https://doi.org/10.1016/j.envsoft.2026.107014", "yellow")`
 
@@ -34,7 +34,7 @@ The goal of `SWATtunR` is to help with the [SWAT+ model](https://swat.tamu.edu/s
 
 - [SWATbuildR](https://github.com/chrisschuerz/SWATbuildR) -
   R tool for building SWAT+ setups; 
-- [SWATprepR](https://biopsichas.github.io/SWATprepR/) - SWAT+ model input data preparation helper. The package is presented in the article @plunge2024b;
+- [SWATprepR](https://swativerse.github.io/SWATprepR/) - SWAT+ model input data preparation helper. The package is presented in the article @plunge2024b;
 - [SWATfarmR](http://chrisschuerz.github.io/SWATfarmR/) - R tool for
   preparing management schedules for SWAT model;
 - [SWATdoctR](https://git.ufz.de/schuerz/swatdoctr) - A collection of
@@ -55,14 +55,14 @@ Detailed information about packages, workflow steps, input data, SWAT+ parameter
 
 ## Installation
 
-You can install the development version of **SWATtunR** from [GitHub](https://github.com/biopsichas/SWATtunR).
+You can install the development version of **SWATtunR** from [GitHub](https://github.com/swativerse/SWATtunR).
 
 ``` r
 # If the package 'remotes' is not installed run first:
 install.packages("remotes")
 
 # The installation of `SWATprepR`.
-remotes::install_github("biopsichas/SWATtunR")
+remotes::install_github("swativerse/SWATtunR")
 ```
 <p style="font-family: times, serif; font-size:11pt; font-style:italic">
 This work was carried out within the **OPTAIN project** (*Optimal strategies to retain and re-use water and nutrients in small agricultural catchments across different soil-climatic regions in Europe*, [cordis.europa.eu](https://cordis.europa.eu)), which has received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement No. 862756.
@@ -72,9 +72,9 @@ It was also supported by the **NORDBALT-ECOSAFE project**, funded by the Europea
 And the **LIFE22-IPE-LT-LIFE-SIP-Vanduo project** (*Integrated water management in Lithuania*, reference: LIFE22-IPE-LT-LIFE-SIP Vanduo / 101104645, [cinea.ec.europa.eu](https://cinea.ec.europa.eu)), funded by the European Union LIFE Programme under grant agreement No. 101104645.
 
 <p>
-  <img src="https://biopsichas.github.io/SWATtunR/reference/figures/eu.png" title="EU LIFE+ logo" alt="eu logo" width="30%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
-  <img src="https://biopsichas.github.io/SWATtunR/reference/figures/nordbalt.png" title="NORDBALT ECOSAFE logo" alt="nordbalt logo" width="20%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
-  <img src="https://biopsichas.github.io/SWATtunR/reference/figures/optain.png" title="OPTAIN logo" alt="optain logo" width="30%" style="display: inline-block; vertical-align: middle;" />
+  <img src="man/figures/eu.png" title="EU LIFE+ logo" alt="eu logo" width="30%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
+  <img src="man/figures/nordbalt.png" title="NORDBALT ECOSAFE logo" alt="nordbalt logo" width="20%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
+  <img src="man/figures/optain.png" title="OPTAIN logo" alt="optain logo" width="30%" style="display: inline-block; vertical-align: middle;" />
 </p>
 
 <br><br><br>  

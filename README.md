@@ -18,13 +18,13 @@ Introduction to SWATtunR
 
 # SWATtunR
 
-[![](https://img.shields.io/badge/devel%20version-0.3.13-blue.svg)](https://github.com/biopsichas/SWATtunR)
-[![](https://img.shields.io/github/last-commit/biopsichas/SWATtunR.svg)](https://github.com/biopsichas/SWATtunR/commits/green)
+[![](https://img.shields.io/badge/devel%20version-0.3.13-blue.svg)](https://github.com/swativerse/SWATtunR)
+[![](https://img.shields.io/github/last-commit/swativerse/SWATtunR.svg)](https://github.com/swativerse/SWATtunR/commits/green)
 [![](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Project Status: Active - The project has reached a stable, usable
 state and is being actively
 developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
-[![](https://img.shields.io/github/languages/code-size/biopsichas/SWATtunR.svg)](https://github.com/biopsichas/SWATtunR)
+[![](https://img.shields.io/github/languages/code-size/swativerse/SWATtunR.svg)](https://github.com/swativerse/SWATtunR)
 [![License:
 MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://cran.r-project.org/web/licenses/MIT)
 [![](https://img.shields.io/badge/doi-https://doi.org/10.1016/j.envsoft.2026.107014-yellow.svg)](https://doi.org/https://doi.org/10.1016/j.envsoft.2026.107014)
@@ -43,7 +43,7 @@ Therefore, we highly recommend trying and using these tools:
 
 - [SWATbuildR](https://github.com/chrisschuerz/SWATbuildR) - R tool for
   building SWAT+ setups;
-- [SWATprepR](https://biopsichas.github.io/SWATprepR/) - SWAT+ model
+- [SWATprepR](https://swativerse.github.io/SWATprepR/) - SWAT+ model
   input data preparation helper. The package is presented in the article
   Plunge, Szabó, et al. (2024);
 - [SWATfarmR](http://chrisschuerz.github.io/SWATfarmR/) - R tool for
@@ -78,14 +78,14 @@ Christoph et al. (2022).
 ## Installation
 
 You can install the development version of **SWATtunR** from
-[GitHub](https://github.com/biopsichas/SWATtunR).
+[GitHub](https://github.com/swativerse/SWATtunR).
 
 ``` r
 # If the package 'remotes' is not installed run first:
 install.packages("remotes")
 
 # The installation of `SWATprepR`.
-remotes::install_github("biopsichas/SWATtunR")
+remotes::install_github("swativerse/SWATtunR")
 ```
 
 <p style="font-family: times, serif; font-size:11pt; font-style:italic">
@@ -108,25 +108,24 @@ the European Union LIFE Programme under grant agreement No. 101104645.
 
 <p>
 
-<img src="https://biopsichas.github.io/SWATtunR/reference/figures/eu.png" title="EU LIFE+ logo" alt="eu logo" width="30%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
-<img src="https://biopsichas.github.io/SWATtunR/reference/figures/nordbalt.png" title="NORDBALT ECOSAFE logo" alt="nordbalt logo" width="20%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
-<img src="https://biopsichas.github.io/SWATtunR/reference/figures/optain.png" title="OPTAIN logo" alt="optain logo" width="30%" style="display: inline-block; vertical-align: middle;" />
+<img src="man/figures/eu.png" title="EU LIFE+ logo" alt="eu logo" width="30%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
+<img src="man/figures/nordbalt.png" title="NORDBALT ECOSAFE logo" alt="nordbalt logo" width="20%" style="display: inline-block; vertical-align: middle; margin-right: 1%;" />
+<img src="man/figures/optain.png" title="OPTAIN logo" alt="optain logo" width="30%" style="display: inline-block; vertical-align: middle;" />
 </p>
 
 <br><br><br>
 
 ## References
 
-<div id="refs" class="references csl-bib-body hanging-indent"
-entry-spacing="0">
+<div id="refs" class="references csl-bib-body hanging-indent">
 
 <div id="ref-optain2022" class="csl-entry">
 
-Christoph, Schürz, Čerkasova Natalja, Farkas Csilla, Nemes Attila,
-Plunge Svajunas, Strauch Michael, Szabó Brigitta, and Piniewski Mikołaj.
-2022. “<span class="nocase">SWAT+ modeling protocol for the assessment
-of water and nutrient retention measures in small agricultural
-catchments</span>.” Zenodo. <https://doi.org/10.5281/zenodo.7463395>.
+Christoph, Schürz, Čerkasova Natalja, Farkas Csilla, et al. 2022.
+*<span class="nocase">SWAT+ modeling protocol for the assessment of
+water and nutrient retention measures in small agricultural
+catchments</span>*. Version 1. Zenodo.
+<https://doi.org/10.5281/zenodo.7463395>.
 
 </div>
 

@@ -12,7 +12,7 @@
 #'   \item \code{"awc.sol | change = relchg"} — relative change
 #' }
 #' For full details on parameter definitions and conventions, see:
-#' <https://biopsichas.github.io/SWATtunR/articles/hc-par.html#hc_step2>
+#' <https://swativerse.github.io/SWATtunR/articles/hc-par.html#hc_step2>
 #' @param model_path Path to the SWAT+ model directory.
 #' @param write_path Optional. Directory where the calibration file(s) will be
 #' written. If \code{NULL} (default), files are written into \code{model_path}.

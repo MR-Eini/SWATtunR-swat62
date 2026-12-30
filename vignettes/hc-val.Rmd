@@ -143,5 +143,5 @@ plot_cal_val(gof_sel_cal, gof_sel_val)
 knitr::include_graphics('figs/cal_val.png')
 ```
 
-If you are satisfied with the validation results, it is advisable to check for any underlying issues in the model setup before proceeding to scenario modeling. This can be done using the SWAT+ model setup verification workflow  with **SWATdoctR** tool described [here](https://biopsichas.github.io/SWATdoctR/), which helps identify potential issues and can save considerable time in later stages of model use. The quality assurance step is particularly important if the model will be applied to scenario analysis for decision-making.
+If you are satisfied with the validation results, it is advisable to check for any underlying issues in the model setup before proceeding to scenario modeling. This can be done using the SWAT+ model setup verification workflow  with **SWATdoctR** tool described [here](https://swativerse.github.io/SWATdoctR/), which helps identify potential issues and can save considerable time in later stages of model use. The quality assurance step is particularly important if the model will be applied to scenario analysis for decision-making.
 
